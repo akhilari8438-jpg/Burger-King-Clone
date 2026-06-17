@@ -1,0 +1,38 @@
+*{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.OffersSec{
+    height: 200px;
+    background-image: linear-gradient(to right, white, orange);
+}
+
+.container{
+    width: 100% !important;
+    margin:0 auto !important;
+}
+.container img{
+    width: 100% !important;
+    display: block !important ;
+    height:auto;
+    
+}
+
+.BKLoyaltyCrown{
+    background-color: rgb(115, 42, 42);
+}
+.customYelloHeading{
+    background-color: rgb(169, 169, 34);
+}
+.cutomCoinColletor{
+    height: 200px;
+    background-color: blue;
+}
+.customPlayAndWin{
+    height: 200px;
+    background-color: rgb(128, 0, 55);
+}
+.customRedeem{
+    height: 200px;
+background-color: rgb(157, 108, 108);
+}
